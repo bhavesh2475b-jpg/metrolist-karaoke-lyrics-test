@@ -1,24 +1,23 @@
-# Metrolist & BTMix — Karaoke & Animated Lyrics Test Builds
+# BTMix — Karaoke & BTMix Animated Lyrics Builds
 
-Test `arm64-v8a` debug builds integrating:
+`arm64-v8a` builds of [BTMix](https://github.com/bhavesh2475b-jpg/BTMix) integrating:
 
-- **Karaoke / Vocal Separation Engine** from [Lelonio/Square](https://github.com/Lelonio/Square) (LiteRT `2.4.2`, GPU MDX-Net 15 MB & CPU Spleeter 39 MB downloaded on demand)
-- **Animated Lyrics Engine** (word/letter spring animation ported from [Spicy Lyrics](https://github.com/Spikerko/spicy-lyrics), with proportional word timing estimation for line-synced lyrics)
+- **Karaoke / Vocal Separation Engine** (LiteRT `2.4.2`, GPU MDX-Net 15 MB & CPU Spleeter 39 MB downloaded on demand)
+- **BTMix Animated Lyrics Engine** (word/letter spring animation with automatic proportional word timing for line-synced lyrics)
 
-## BTMix Build (v2 — BTMix Animated, Vertical Dials, Separate Package ID)
+## Latest: BTMix Signed Release Build (v3 — 19 MB)
 
-- **Package name:** `com.btmix.music.debug` (installs cleanly alongside Metrolist)
-- **[BTMix-karaoke-lyrics-arm64-debug.apk](https://github.com/bhavesh2475b-jpg/metrolist-karaoke-lyrics-test/raw/main/BTMix-karaoke-lyrics-arm64-debug.apk)** (`arm64-v8a`, ~54 MB)
-  - SHA-256: `dd9f25b2a729a042037247dc6213d71be230e95c4ec60903faf84eb36cbd627f`
+- **Package name:** `com.btmix.music` (`BTMix`, installs cleanly alongside Metrolist)
+- **[BTMix-karaoke-lyrics-arm64-release.apk](https://github.com/bhavesh2475b-jpg/metrolist-karaoke-lyrics-test/raw/main/BTMix-karaoke-lyrics-arm64-release.apk)** (`arm64-v8a`, R8 + resource shrunk + Baseline Profile, ~19 MB)
+  - SHA-256: `0cf17be82e125b37e4a8d9806300b935f49c2930010ba3933cfa35ccef3650cc`
 - **[btmix-karaoke-lyrics-sources.zip](https://github.com/bhavesh2475b-jpg/metrolist-karaoke-lyrics-test/raw/main/btmix-karaoke-lyrics-sources.zip)** — patch + added Kotlin files (GPL-3.0-or-later / AGPL-3.0)
 
-### Where to find the options in BTMix
+### Features
 - **Settings → Lyrics → Display:** `Lyrics engine` (`BTMix Default` / `BTMix Animated`) and `BTMix sync mode` (`Syllable` / `Word` / `Line`).
 - **Settings → Player → Karaoke (vocal separation):** `Enable karaoke mode`, `Show vertical sliders on lyrics page`, `Karaoke model` (`Quality GPU · 15 MB` / `Light CPU · 39 MB`), `A cappella (vocals only)`, and `Vocal separation strength`.
-- **Lyrics page 3-dot menu:** All of the same toggles, vertical slider toggle, model switch, strength slider, and live model download/ready status.
-- **Lyrics page (when karaoke enabled & vertical sliders on):** Apple Music-style **Karaoke** and **A cappella** vertical capsule dials in the bottom-right corner.
+- **Lyrics page 3-dot menu:** Same toggles, vertical slider toggle, model switch, strength slider, and live download/ready status.
+- **Adaptive Apple Music-style vertical sliders on the lyrics page:** Dynamically follow each song's `MaterialTheme.colorScheme` (and Liquid Glass when active) with `playerControlBlend()`, distinct icons (**♫ Karaoke** / **((mic)) Vocals**), clear labels, and haptic boundary ticks.
 
-## Upstream Metrolist Build
-
-- **[Metrolist-karaoke-lyrics-arm64-debug.apk](https://github.com/bhavesh2475b-jpg/metrolist-karaoke-lyrics-test/raw/main/Metrolist-karaoke-lyrics-arm64-debug.apk)** (`arm64-v8a`, `v14.2.1`, ~55.2 MB)
-  - SHA-256: `35bf4c33755fb2793128d3552e5614aa7b8fab81b1c3507be0e0a68ee3216012`
+## Previous Debug Builds
+- [BTMix-karaoke-lyrics-arm64-debug.apk](https://github.com/bhavesh2475b-jpg/metrolist-karaoke-lyrics-test/raw/main/BTMix-karaoke-lyrics-arm64-debug.apk) (`com.btmix.music.debug`, 53.3 MB)
+- [Metrolist-karaoke-lyrics-arm64-debug.apk](https://github.com/bhavesh2475b-jpg/metrolist-karaoke-lyrics-test/raw/main/Metrolist-karaoke-lyrics-arm64-debug.apk) (`com.metrolist.music.debug`, 55.2 MB)
